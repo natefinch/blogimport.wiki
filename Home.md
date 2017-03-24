@@ -1,1 +1,1 @@
-Welcome to the blogimport wiki!
+[How-to run blogimport](https://github.com/natefinch/blogimport/wiki/How-to-run-blogimport)

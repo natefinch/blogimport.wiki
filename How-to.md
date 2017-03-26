@@ -1,4 +1,3 @@
-# How to run
 * Install go
 * `cd` to downloaded `blogimport-master`
 * run `go build`
